@@ -7,11 +7,11 @@
 ## 랜덤 추천 문제
 
 <!-- DAILY:START -->
-> **2026-12-02** · 아직 안 푼 280문제 중에서 뽑았다.
+> **2026-12-04** · 아직 안 푼 280문제 중에서 뽑았다.
 
-1. **[중요한 단어를 스포 방지](https://school.programmers.co.kr/learn/courses/30/lessons/468370)** · Lv.1 · 정답률 28%
-2. **[하샤드 수](https://school.programmers.co.kr/learn/courses/30/lessons/12947)** · Lv.1 · 정답률 88%
-3. **[모의고사](https://school.programmers.co.kr/learn/courses/30/lessons/42840)** · Lv.1 · 정답률 68%
+1. **[등굣길](https://school.programmers.co.kr/learn/courses/30/lessons/42898)** · Lv.3 · 정답률 63%
+2. **[숫자 블록](https://school.programmers.co.kr/learn/courses/30/lessons/12923)** · Lv.2 · 정답률 41%
+3. **[하노이의 탑](https://school.programmers.co.kr/learn/courses/30/lessons/12946)** · Lv.2 · 정답률 48%
 
 <sub>매일 자정에 새로 뽑힌다.</sub>
 <!-- DAILY:END -->
@@ -19,8 +19,8 @@
 ## 연속 학습
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/grass-dark.svg?v=1796216236">
-  <img alt="연속 학습 기록" src="assets/grass-light.svg?v=1796216236">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/grass-dark.svg?v=1796317486">
+  <img alt="연속 학습 기록" src="assets/grass-light.svg?v=1796317486">
 </picture>
 
 <!-- STREAK:START -->
