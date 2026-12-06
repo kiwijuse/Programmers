@@ -7,11 +7,11 @@
 ## 랜덤 추천 문제
 
 <!-- DAILY:START -->
-> **2026-12-06** · 아직 안 푼 280문제 중에서 뽑았다.
+> **2026-12-07** · 아직 안 푼 280문제 중에서 뽑았다.
 
-1. **[연속 펄스 부분 수열의 합](https://school.programmers.co.kr/learn/courses/30/lessons/161988)** · Lv.3 · 정답률 52%
-2. **[줄 서는 방법](https://school.programmers.co.kr/learn/courses/30/lessons/12936)** · Lv.2 · 정답률 50%
-3. **[제일 작은 수 제거하기](https://school.programmers.co.kr/learn/courses/30/lessons/12935)** · Lv.1 · 정답률 86%
+1. **[[PCCP 기출문제] 2번 / 석유 시추](https://school.programmers.co.kr/learn/courses/30/lessons/250136)** · Lv.2 · 정답률 46%
+2. **[예산](https://school.programmers.co.kr/learn/courses/30/lessons/12982)** · Lv.1 · 정답률 78%
+3. **[[PCCP 기출문제] 4번 / 수레 움직이기](https://school.programmers.co.kr/learn/courses/30/lessons/250134)** · Lv.3 · 정답률 23%
 
 <sub>매일 자정에 새로 뽑힌다.</sub>
 <!-- DAILY:END -->
@@ -19,8 +19,8 @@
 ## 연속 학습
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/grass-dark.svg?v=1796508720">
-  <img alt="연속 학습 기록" src="assets/grass-light.svg?v=1796508720">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/grass-dark.svg?v=1796595392">
+  <img alt="연속 학습 기록" src="assets/grass-light.svg?v=1796595392">
 </picture>
 
 <!-- STREAK:START -->
