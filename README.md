@@ -7,11 +7,11 @@
 ## 랜덤 추천 문제
 
 <!-- DAILY:START -->
-> **2026-12-07** · 아직 안 푼 280문제 중에서 뽑았다.
+> **2026-12-08** · 아직 안 푼 280문제 중에서 뽑았다.
 
-1. **[[PCCP 기출문제] 2번 / 석유 시추](https://school.programmers.co.kr/learn/courses/30/lessons/250136)** · Lv.2 · 정답률 46%
-2. **[예산](https://school.programmers.co.kr/learn/courses/30/lessons/12982)** · Lv.1 · 정답률 78%
-3. **[[PCCP 기출문제] 4번 / 수레 움직이기](https://school.programmers.co.kr/learn/courses/30/lessons/250134)** · Lv.3 · 정답률 23%
+1. **[혼자 놀기의 달인](https://school.programmers.co.kr/learn/courses/30/lessons/131130)** · Lv.2 · 정답률 38%
+2. **[징검다리 건너기](https://school.programmers.co.kr/learn/courses/30/lessons/64062)** · Lv.3 · 정답률 52%
+3. **[소수 찾기](https://school.programmers.co.kr/learn/courses/30/lessons/12921)** · Lv.1 · 정답률 64%
 
 <sub>매일 자정에 새로 뽑힌다.</sub>
 <!-- DAILY:END -->
@@ -19,8 +19,8 @@
 ## 연속 학습
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/grass-dark.svg?v=1796595392">
-  <img alt="연속 학습 기록" src="assets/grass-light.svg?v=1796595392">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/grass-dark.svg?v=1796702530">
+  <img alt="연속 학습 기록" src="assets/grass-light.svg?v=1796702530">
 </picture>
 
 <!-- STREAK:START -->
