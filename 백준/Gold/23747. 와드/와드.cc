@@ -6,49 +6,39 @@
 using namespace std;
 
 char map[1004][1004];
-bool check[1004][1004];
 int dx[] = { 0,0,1,-1 };
 int dy[] = { 1,-1,0,0 };
 int y, x, current_y, current_x;
 queue<pair<int, int>> q;
 
 void bfs(int bfs_y, int bfs_x) {
+    char word = map[bfs_y][bfs_x];
+    if (word == '.') return;
     q.push(make_pair(bfs_y, bfs_x));
+    map[bfs_y][bfs_x] = '.';
     while (!q.empty()) {
         int yy = q.front().first;
         int xx = q.front().second;
-        check[yy][xx] = true;
         q.pop();
-        char word = map[yy][xx];
-        map[yy][xx] = '.';
         for (int i = 0; i < 4; i++) {
             int ny = yy + dy[i];
             int nx = xx + dx[i];
             if (nx < 0 || nx >= x || ny < 0 || ny >= y)
                 continue;
-            if (!check[ny][nx] && map[ny][nx] == word) {
+            if (map[ny][nx] == word) {
                 q.push(make_pair(ny, nx));
+                map[ny][nx] = '.';
             }
         }
     }
 }
 
 void A(char command) {
-    if (command == 'W') { //와드 설치
-        bfs(current_y, current_x);
-    }
-    else if (command == 'U') {
-        current_y -= 1;
-    }
-    else if (command == 'D') {
-        current_y += 1;
-    }
-    else if (command == 'L') {
-        current_x -= 1;
-    }
-    else if (command == 'R') {
-        current_x += 1;
-    }
+    if (command == 'W')bfs(current_y, current_x);
+    else if (command == 'U')current_y--;
+    else if (command == 'D')current_y++;
+    else if (command == 'L')current_x--;
+    else if (command == 'R')current_x++;
 }
 
 int main() {
@@ -56,13 +46,11 @@ int main() {
     cin.tie(NULL);    
     cin >> y >> x;
     for (int i = 0; i < y; i++) {
-        for (int j = 0; j < x; j++) {
-            cin >> map[i][j];
-        }
+        cin >> map[i];
     }
     cin >> current_y >> current_x;
-    current_y -= 1;
-    current_x -= 1;
+    current_y--;
+    current_x--;
     string command;
     cin >> command;
     for (int i = 0; i < command.length(); i++) {
