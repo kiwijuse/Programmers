@@ -7,11 +7,11 @@
 ## 랜덤 추천 문제
 
 <!-- DAILY:START -->
-> **2026-12-29** · 아직 안 푼 280문제 중에서 뽑았다.
+> **2026-12-30** · 아직 안 푼 280문제 중에서 뽑았다.
 
-1. **[지게차와 크레인](https://school.programmers.co.kr/learn/courses/30/lessons/388353)** · Lv.2 · 정답률 47%
-2. **[부대복귀](https://school.programmers.co.kr/learn/courses/30/lessons/132266)** · Lv.3 · 정답률 53%
-3. **[2016년](https://school.programmers.co.kr/learn/courses/30/lessons/12901)** · Lv.1 · 정답률 67%
+1. **[매칭 점수](https://school.programmers.co.kr/learn/courses/30/lessons/42893)** · Lv.3 · 정답률 22%
+2. **[튜플](https://school.programmers.co.kr/learn/courses/30/lessons/64065)** · Lv.2 · 정답률 66%
+3. **[[PCCP 기출문제] 1번 / 붕대 감기](https://school.programmers.co.kr/learn/courses/30/lessons/250137)** · Lv.1 · 정답률 47%
 
 <sub>매일 자정에 새로 뽑힌다.</sub>
 <!-- DAILY:END -->
@@ -19,8 +19,8 @@
 ## 연속 학습
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/grass-dark.svg?v=1798502787">
-  <img alt="연속 학습 기록" src="assets/grass-light.svg?v=1798502787">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/grass-dark.svg?v=1798580726">
+  <img alt="연속 학습 기록" src="assets/grass-light.svg?v=1798580726">
 </picture>
 
 <!-- STREAK:START -->
